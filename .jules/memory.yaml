@@ -100,3 +100,13 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-006
+  domain: documentation
+  trigger: "Compare docs/API.md init signature and config options with actual validation in packages/sdk/src/index.js and packages/sdk/src/core/config.js"
+  pattern: >
+    API contract drift observed (C1): SDK docs incorrectly duplicated and incorrectly mapped `enabled`, `allowUnconfirmedConsent`, `nonce`, `criticalSelectors`, `commerceActions`, `pageTypes`, and `endpointFilter` to descriptions/defaults. It was missing some options entirely and incorrectly defaulting others.
+  implication: "Always ensure docs strictly reflect `DEFAULT_CONFIG` in `packages/sdk/src/core/config.js`."
+  source: scribe
+  confirmed: 2025-05-24
+  recurrence: 1
