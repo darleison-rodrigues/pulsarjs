@@ -100,3 +100,13 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-006
+  domain: documentation
+  trigger: "Comparing documentation in docs/api/02-core-methods.md with packages/sdk/src/core/config.js"
+  pattern: >
+    A structural fact about this codebase, confirmed mechanically by comparing source code with documentation directly: duplicated configuration options (`allowUnconfirmedConsent`, `nonce`) existed in `docs/api/02-core-methods.md`.
+  implication: "Always ensure `docs/api/02-core-methods.md` maintains a strictly 1-to-1 mapping with `DEFAULT_CONFIG` without duplicates."
+  source: scribe
+  confirmed: 2026-05-22
+  recurrence: 1
