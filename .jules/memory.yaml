@@ -100,3 +100,12 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+- id: mem-007
+  domain: documentation
+  trigger: "Compare README.md with package.json."
+  pattern: >
+    The setup instructions in README.md incorrectly specified the long form `pnpm --recursive run build` rather than using the root workspace commands defined in `package.json` (`pnpm run build`, `pnpm run test`, `pnpm run typecheck`).
+  implication: "Always ensure the setup instructions in README.md match the scripts defined in the root package.json."
+  source: scribe
+  confirmed: 2026-05-23
+  recurrence: 1
