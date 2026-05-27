@@ -100,3 +100,13 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-006
+  domain: documentation
+  trigger: "Compare docs/api/02-core-methods.md init signature and config options with packages/sdk/src/core/config.js"
+  pattern: >
+    API contract drift observed (C1): The `Pulsar.init(config)` configuration table in `docs/api/02-core-methods.md` had duplicate entries for `allowUnconfirmedConsent` and `nonce`, and was missing `commerceActions` and `pageTypes` which are defined in `DEFAULT_CONFIG` in `packages/sdk/src/core/config.js` and expected to be documented from providers.
+  implication: "Always ensure docs/api/02-core-methods.md strictly matches the `DEFAULT_CONFIG` in `packages/sdk/src/core/config.js`, without duplicate entries."
+  source: scribe
+  confirmed: 2026-05-27
+  recurrence: 1
