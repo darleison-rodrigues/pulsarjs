@@ -100,3 +100,12 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+- id: mem-006
+  domain: documentation
+  trigger: "verifying Pulsar.init config options in docs/api/02-core-methods.md"
+  pattern: >
+    API contract drift observed (C1): `allowUnconfirmedConsent` and `nonce` had multiple duplicated entries in the configuration options table in `docs/api/02-core-methods.md`.
+  implication: "Always ensure the config table contains exactly one entry per option that matches `DEFAULT_CONFIG` in `packages/sdk/src/core/config.js` without duplication."
+  source: scribe
+  confirmed: 2025-05-24
+  recurrence: 1
