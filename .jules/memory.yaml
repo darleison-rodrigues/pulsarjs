@@ -100,3 +100,13 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-007
+  domain: documentation
+  trigger: "Compare README.md with package.json."
+  pattern: >
+    The setup instructions in README.md were using verbose recursive flags for workspace commands instead of the direct script names defined in the root package.json.
+  implication: "Always ensure the setup instructions in README.md match the exact scripts defined in the root package.json."
+  source: scribe
+  confirmed: 2025-05-24
+  recurrence: 1
