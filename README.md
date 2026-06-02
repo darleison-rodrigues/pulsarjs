@@ -123,12 +123,12 @@ PulsarJS operates as a **data processor** under merchant instruction. Legal basi
 # Install
 pnpm install
 
-# Build
-pnpm --recursive run build
+# Build <!-- DOCS: H3 -->
+pnpm run build
 
-# Test
-pnpm --recursive --if-present run test
-pnpm --recursive --if-present run typecheck
+# Test <!-- DOCS: H3 -->
+pnpm run test
+pnpm run typecheck
 
 # Lint
 pnpm exec eslint .
