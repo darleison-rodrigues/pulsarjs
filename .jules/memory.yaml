@@ -100,3 +100,12 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+- id: mem-006
+  domain: documentation
+  trigger: "Compare docs/API.md with packages/sdk/src/index.js init contract."
+  pattern: >
+    A structural fact about this codebase, confirmed mechanically by comparing source code with documentation directly: the file `docs/API.md` mandated by the Scribe scope rules is missing, as the API documentation has been reorganized into `docs/api/02-core-methods.md`.
+  implication: "I MUST skip updating `docs/api/02-core-methods.md` because it is outside the explicitly authorized file list. I must only report findings in memory."
+  source: scribe
+  confirmed: 2026-06-05
+  recurrence: 1
