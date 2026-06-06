@@ -100,3 +100,13 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-006
+  domain: documentation
+  trigger: "Compare CLAUDE.md module map with actual packages/sdk/src/ structure."
+  pattern: >
+    A structural fact about this codebase, confirmed mechanically by comparing source code with documentation directly. CLAUDE.md was entirely missing from the repository, causing a stale/missing module map discrepancy (H2).
+  implication: "Always ensure CLAUDE.md exists and accurately reflects the module map of packages/sdk/src/ structure."
+  source: scribe
+  confirmed: 2026-06-06
+  recurrence: 1
