@@ -100,3 +100,13 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-006
+  domain: documentation
+  trigger: "Compare docs/API.md init signature and config options with actual validation in packages/sdk/src/index.js or packages/sdk/src/core/config.js."
+  pattern: >
+    API contract drift observed (C1): The `Pulsar.init(config)` options table in `docs/api/02-core-methods.md` contained duplicated entries for `allowUnconfirmedConsent` and `nonce`, which caused documentation formatting issues and discrepancies compared to `DEFAULT_CONFIG` in `packages/sdk/src/core/config.js`.
+  implication: "Always ensure the configuration table in API docs strictly matches the `DEFAULT_CONFIG` in `src/core/config.js` without any duplicated options."
+  source: scribe
+  confirmed: 2026-06-13
+  recurrence: 1
