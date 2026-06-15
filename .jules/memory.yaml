@@ -100,3 +100,14 @@
   source: scribe
   confirmed: 2026-04-05
   recurrence: 1
+
+- id: mem-007
+  domain: documentation
+  trigger: "scanning for C1 in docs/API.md"
+  pattern: >
+    A structural fact about this codebase, confirmed mechanically
+    by comparing source code with documentation directly. `docs/API.md` does not exist due to prior reorganization. Fixing the C1 API contract drift would require operating on an unlisted file (`docs/api/02-core-methods.md`) or reorganizing the `docs/` structure, both of which are strictly prohibited by my operating constraints.
+  implication: "Stop execution and skip the C1 fix, as the required file is outside the allowed scope and directory reorganization is prohibited."
+  source: scribe
+  confirmed: 2026-06-15
+  recurrence: 1
