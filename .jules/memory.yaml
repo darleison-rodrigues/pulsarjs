@@ -19,7 +19,7 @@
   implication: "Always verify `DEFAULT_CONFIG` in `packages/sdk/src/core/config.js` when maintaining or editing configuration docs in `docs/api/02-core-methods.md`."
   source: scribe
   confirmed: 2026-04-01
-  recurrence: 1
+  recurrence: 2
   success_count: 0
   failure_count: 0
   last_used: 2026-04-01
