@@ -87,6 +87,8 @@ Returns the current `Scope` instance for tag/breadcrumb management. Available me
 - `setExtra(key, value)`
 - `setMaxBreadcrumbs(max)`
 - `addBreadcrumb(crumb)`
+- `getScopeData()` <!-- DOCS: C2 -->
+- `clone()` <!-- DOCS: C2 -->
 
 ```javascript
 // Add experiment details
